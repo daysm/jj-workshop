@@ -4,6 +4,6 @@ Make some changes to this file.
 
 Maybe fill this out?
 
-* The best superhero is ___________
 * The best operating system is macOS
 * The best text editor is Zed
+* The best kind of phone is an iPhone
